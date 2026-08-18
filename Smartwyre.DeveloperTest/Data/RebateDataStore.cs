@@ -2,7 +2,7 @@
 
 namespace Smartwyre.DeveloperTest.Data;
 
-public class RebateDataStore
+public class RebateDataStore : IRebateRepository
 {
     public Rebate GetRebate(string rebateIdentifier)
     {
